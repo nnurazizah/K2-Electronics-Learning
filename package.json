@@ -1,8 +1,12 @@
+
 {
   "name": "k2-electronics-learning",
   "version": "0.0.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": "20.x"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
