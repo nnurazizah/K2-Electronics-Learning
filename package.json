@@ -1,11 +1,10 @@
-
 {
   "name": "k2-electronics-learning",
   "version": "0.0.0",
   "private": true,
   "type": "module",
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "scripts": {
     "dev": "vite",
@@ -16,7 +15,6 @@
     "vite": "^8.4.0"
   },
   "dependencies": {
-    "mind-ar": "^1.2.5",
     "three": "^0.187.0"
   }
 }
